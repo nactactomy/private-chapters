@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Story Library — Private Chapters</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    body { font-family: 'Inter', system-ui, sans-serif; }
+  </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100 min-h-screen">
+
+  <nav class="border-b border-zinc-800/80 sticky top-0 bg-zinc-950/90 backdrop-blur z-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2">
+        <div class="w-7 h-7 rounded-md bg-gradient-to-br from-fuchsia-500 to-purple-700 flex items-center justify-center text-white font-bold text-xs">PC</div>
+        <span class="font-medium text-sm">Private Chapters</span>
+      </a>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="/pricing.html" class="text-zinc-400 hover:text-white">Pricing</a>
+        <a href="/signup.html" class="text-fuchsia-400 hover:text-fuchsia-300">Sign up</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
+    <div class="mb-10">
+      <h1 class="text-2xl sm:text-3xl font-bold mb-2">Story Library</h1>
+      <p class="text-zinc-400 text-sm">Choose a story. Free users can read one. Upgrade to personalize names and add audio.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      
+      <!-- Free story -->
+      <a href="/free-story.html" class="group block bg-zinc-900/60 border border-zinc-800 hover:border-fuchsia-800/60 rounded-xl p-5 transition">
+        <div class="flex items-center gap-2 mb-3">
+          <span class="text-xs font-medium px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400">Free</span>
+        </div>
+        <h2 class="font-semibold mb-1 group-hover:text-fuchsia-300 transition">The Night We Got Away</h2>
+        <p class="text-sm text-zinc-400 line-clamp-2">A slow, intimate evening in a hotel room. Heavy on connection and extended foreplay.</p>
+      </a>
+
+      <!-- Locked stories -->
+      <div class="relative bg-zinc-900/40 border border-zinc-800 rounded-xl p-5 opacity-80">
+        <div class="absolute inset-0 bg-zinc-950/40 rounded-xl flex items-center justify-center">
+          <span class="text-xs font-medium px-3 py-1 rounded-full bg-zinc-800 text-zinc-400 border border-zinc-700">Members</span>
+        </div>
+        <h2 class="font-semibold mb-1 text-zinc-500">Late Night at the Office</h2>
+        <p class="text-sm text-zinc-600">She surprises him while he’s working late. Subtle control, long back-and-forth on the couch.</p>
+      </div>
+
+      <div class="relative bg-zinc-900/40 border border-zinc-800 rounded-xl p-5 opacity-80">
+        <div class="absolute inset-0 bg-zinc-950/40 rounded-xl flex items-center justify-center">
+          <span class="text-xs font-medium px-3 py-1 rounded-full bg-zinc-800 text-zinc-400 border border-zinc-700">Members</span>
+        </div>
+        <h2 class="font-semibold mb-1 text-zinc-500">After the Shower</h2>
+        <p class="text-sm text-zinc-600">Fresh from the shower, toys on the nightstand. Extended mutual focus with vibrator and stroker.</p>
+      </div>
+
+      <div class="relative bg-zinc-900/40 border border-zinc-800 rounded-xl p-5 opacity-80">
+        <div class="absolute inset-0 bg-zinc-950/40 rounded-xl flex items-center justify-center">
+          <span class="text-xs font-medium px-3 py-1 rounded-full bg-zinc-800 text-zinc-400 border border-zinc-700">Members</span>
+        </div>
+        <h2 class="font-semibold mb-1 text-zinc-500">More stories coming</h2>
+        <p class="text-sm text-zinc-600">New scenarios are added regularly for subscribers.</p>
+      </div>
+
+    </div>
+
+    <div class="mt-12 p-6 rounded-2xl bg-zinc-900 border border-zinc-800 text-center">
+      <p class="text-zinc-300 mb-4">Want full access to every story with your names and audio?</p>
+      <a href="/pricing.html" class="inline-flex px-6 py-2.5 bg-fuchsia-600 hover:bg-fuchsia-500 text-white font-medium rounded-lg transition">
+        View plans
+      </a>
+    </div>
+  </main>
+
+  <footer class="border-t border-zinc-900 py-8 mt-8">
+    <div class="max-w-5xl mx-auto px-4 text-center text-xs text-zinc-600">
+      Private Chapters • 18+ only • All stories are fictional
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing — Private Chapters</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              500: '#d946ef',
+              600: '#c026d3',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    body { font-family: 'Inter', system-ui, sans-serif; }
+  </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100 min-h-screen">
+
+  <nav class="border-b border-zinc-800/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-fuchsia-500 to-purple-700 flex items-center justify-center text-white font-bold text-sm">PC</div>
+        <span class="font-semibold">Private Chapters</span>
+      </a>
+      <a href="/signup.html" class="text-sm text-fuchsia-400 hover:text-fuchsia-300">Create account</a>
+    </div>
+  </nav>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-16">
+    <div class="text-center mb-14">
+      <h1 class="text-3xl sm:text-4xl font-bold mb-3">Choose how you want to use Private Chapters</h1>
+      <p class="text-zinc-400">Start free. Upgrade when you’re ready for your names and audio.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+      <!-- Free -->
+      <div class="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-6 flex flex-col">
+        <h2 class="font-semibold text-lg">Free</h2>
+        <div class="mt-2 mb-6">
+          <span class="text-3xl font-bold">$0</span>
+        </div>
+        <ul class="space-y-3 text-sm text-zinc-400 flex-1 mb-8">
+          <li class="flex gap-2"><span class="text-emerald-400">✓</span> One complete story</li>
+          <li class="flex gap-2"><span class="text-emerald-400">✓</span> Fixed names only</li>
+          <li class="flex gap-2 text-zinc-500"><span>×</span> Name personalization</li>
+          <li class="flex gap-2 text-zinc-500"><span>×</span> Audio narration</li>
+        </ul>
+        <a href="/signup.html" class="block text-center py-2.5 rounded-lg border border-zinc-700 hover:border-zinc-500 font-medium transition">Get free story</a>
+      </div>
+
+      <!-- Pay as you go -->
+      <div class="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-6 flex flex-col">
+        <h2 class="font-semibold text-lg">Pay as you go</h2>
+        <div class="mt-2 mb-6">
+          <span class="text-3xl font-bold">$3.99</span>
+          <span class="text-zinc-500 text-sm"> / story</span>
+        </div>
+        <ul class="space-y-3 text-sm text-zinc-400 flex-1 mb-8">
+          <li class="flex gap-2"><span class="text-emerald-400">✓</span> Your names in the story</li>
+          <li class="flex gap-2"><span class="text-emerald-400">✓</span> High-quality audio</li>
+          <li class="flex gap-2"><span class="text-emerald-400">✓</span> Keep the personalized version</li>
+          <li class="flex gap-2"><span class="text-emerald-400">✓</span> No subscription</li>
+        </ul>
+        <a href="/signup.html" class="block text-center py-2.5 rounded-lg border border-zinc-700 hover:border-zinc-500 font-medium transition">Get started</a>
+      </div>
+
+      <!-- Monthly -->
+      <div class="bg-gradient-to-b from-fuchsia-950/50 to-zinc-900/50 border border-fuchsia-800/40 rounded-2xl p-6 flex flex-col relative">
+        <div class="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-0.5 bg-fuchsia-600 text-white text-xs font-medium rounded-full">Best value</div>
+        <h2 class="font-semibold text-lg">Monthly</h2>
+        <div class="mt-2 mb-6">
+          <span class="text-3xl font-bold">$9.99</span>
+          <span class="text-zinc-500 text-sm"> / month</span>
+        </div>
+        <ul class="space-y-3 text-sm text-zinc-300 flex-1 mb-8">
+          <li class="flex gap-2"><span class="text-fuchsia-400">✓</span> Unlimited stories</li>
+          <li class="flex gap-2"><span class="text-fuchsia-400">✓</span> Name personalization</li>
+          <li class="flex gap-2"><span class="text-fuchsia-400">✓</span> Unlimited audio</li>
+          <li class="flex gap-2"><span class="text-fuchsia-400">✓</span> New stories added regularly</li>
+          <li class="flex gap-2"><span class="text-fuchsia-400">✓</span> Save & re-listen anytime</li>
+        </ul>
+        <a href="/signup.html" class="block text-center py-2.5 rounded-lg bg-fuchsia-600 hover:bg-fuchsia-500 font-medium transition">Start monthly plan</a>
+      </div>
+    </div>
+
+    <div class="mt-16 max-w-2xl mx-auto text-center">
+      <h3 class="font-semibold mb-3">Questions</h3>
+      <div class="text-sm text-zinc-400 space-y-4 text-left">
+        <div>
+          <p class="font-medium text-zinc-300">Can both of us use the same account?</p>
+          <p class="mt-1">Yes. One account is designed for a couple to share.</p>
+        </div>
+        <div>
+          <p class="font-medium text-zinc-300">Is my content private?</p>
+          <p class="mt-1">Yes. Stories and audio are private to your account. We do not share them.</p>
+        </div>
+        <div>
+          <p class="font-medium text-zinc-300">What voice is used for narration?</p>
+          <p class="mt-1">We use high-quality neural voices (via ElevenLabs) chosen for natural, intimate delivery.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-zinc-900 py-8">
+    <div class="max-w-5xl mx-auto px-4 text-center text-xs text-zinc-600">
+      Private Chapters • 18+ only
+    </div>
+  </footer>
+</body>
+</html>

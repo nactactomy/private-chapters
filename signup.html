@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up — Private Chapters</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              500: '#d946ef',
+              600: '#c026d3',
+              700: '#a21caf',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    body { font-family: 'Inter', system-ui, sans-serif; }
+  </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100 min-h-screen flex flex-col">
+
+  <!-- Nav -->
+  <nav class="border-b border-zinc-800/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center">
+      <a href="/" class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-fuchsia-500 to-purple-700 flex items-center justify-center text-white font-bold text-sm">PC</div>
+        <span class="font-semibold text-lg">Private Chapters</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="flex-1 flex items-center justify-center px-4 py-16">
+    <div class="w-full max-w-md">
+      <div class="text-center mb-8">
+        <h1 class="text-2xl font-bold mb-2">Create your account</h1>
+        <p class="text-zinc-400 text-sm">Get one free story instantly. No credit card needed.</p>
+      </div>
+
+      <form id="signup-form" class="bg-zinc-900/60 border border-zinc-800 rounded-2xl p-6 sm:p-8 space-y-5">
+        <div>
+          <label for="email" class="block text-sm font-medium text-zinc-300 mb-1.5">Email</label>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            required
+            placeholder="you@example.com"
+            class="w-full px-4 py-2.5 bg-zinc-950 border border-zinc-700 rounded-lg text-zinc-100 placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-fuchsia-600 focus:border-transparent transition"
+          >
+        </div>
+
+        <div>
+          <label for="password" class="block text-sm font-medium text-zinc-300 mb-1.5">Password</label>
+          <input 
+            type="password" 
+            id="password" 
+            name="password" 
+            required
+            minlength="8"
+            placeholder="At least 8 characters"
+            class="w-full px-4 py-2.5 bg-zinc-950 border border-zinc-700 rounded-lg text-zinc-100 placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-fuchsia-600 focus:border-transparent transition"
+          >
+        </div>
+
+        <div class="flex items-start gap-3">
+          <input type="checkbox" id="age" required class="mt-1 w-4 h-4 rounded border-zinc-600 bg-zinc-950 text-fuchsia-600 focus:ring-fuchsia-600">
+          <label for="age" class="text-sm text-zinc-400">I confirm that I am 18 years of age or older and that any partner I share this with is also 18+.</label>
+        </div>
+
+        <button 
+          type="submit"
+          class="w-full bg-fuchsia-600 hover:bg-fuchsia-500 text-white font-semibold py-3 rounded-lg transition"
+        >
+          Create account & get free story
+        </button>
+
+        <p class="text-center text-sm text-zinc-500">
+          Already have an account? 
+          <a href="/login.html" class="text-fuchsia-400 hover:text-fuchsia-300">Log in</a>
+        </p>
+      </form>
+
+      <p class="mt-6 text-center text-xs text-zinc-600">
+        By creating an account you agree to our Terms and Privacy Policy.
+      </p>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById('signup-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      // Prototype only — later this will call the real API
+      const email = document.getElementById('email').value;
+      localStorage.setItem('pc_user_email', email);
+      localStorage.setItem('pc_free_story_used', 'false');
+      window.location.href = '/free-story.html';
+    });
+  </script>
+</body>
+</html>
